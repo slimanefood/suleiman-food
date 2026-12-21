@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>SULEIMAN FOOD – Menu</title>
-<meta name="claude:search" content="Digital menu for SULEIMAN FOOD, a snack and fast-food restaurant. Browse pizza, sandwiches, panini, burgers, tacos, plates, pasta and juices with prices in DH. Dark brown leather look with gold ornaments and script titles, made to open on a phone from a table QR code.">
+<title>SLIMANE FOOD – Menu</title>
+<meta name="claude:search" content="Digital menu for SLIMANE FOOD, a snack and fast-food restaurant. Browse pizza, sandwiches, panini, shawarma, burgers, tacos, plates, pasta and juices with prices in DH. Dark brown leather look with gold ornaments and script titles, made to open on a phone from a table QR code.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Cormorant+Garamond:wght@500;600&display=swap" rel="stylesheet">
@@ -41,6 +41,10 @@ li i{flex:1;border-bottom:1.5px dotted rgba(211,169,100,.6);transform:translateY
 li b{color:var(--gold);font-weight:600;white-space:nowrap}
 footer{padding:40px 24px 96px;margin-top:28px}
 footer .script{font-size:2.1rem;line-height:1.2}
+.avis{display:inline-block;margin-top:26px;padding:12px 28px;border:1px solid var(--gold);border-radius:999px;color:var(--gold);text-decoration:none;font-size:1.25rem;letter-spacing:.5px;background:rgba(211,169,100,.08)}
+.avis:active{background:rgba(211,169,100,.22)}
+.avis:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+.wa{margin-top:14px}
 @media (prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
 </style>
 </head>
@@ -52,11 +56,11 @@ footer .script{font-size:2.1rem;line-height:1.2}
 
 <header class="hero">
 <svg class="cn tl" aria-hidden="true"><use href="#co"/></svg><svg class="cn tr" aria-hidden="true"><use href="#co"/></svg>
-<svg class="logo" viewBox="0 0 600 600" role="img" aria-label="SULEIMAN FOOD – Snack &amp; Fast Food">
+<svg class="logo" viewBox="0 0 600 600" role="img" aria-label="SLIMANE FOOD – Snack &amp; Fast Food">
 <circle cx="300" cy="300" r="290" fill="#1b110a"/><circle cx="300" cy="300" r="278" fill="none" stroke="#d3a964" stroke-width="6"/><circle cx="300" cy="300" r="262" fill="none" stroke="#d3a964" stroke-width="1.5"/>
 <g fill="#d3a964"><path d="M212 238A88 76 0 0 1 388 238Z"/><rect x="204" y="252" width="192" height="20" rx="10"/><rect x="212" y="282" width="176" height="18" rx="9"/><path d="M212 310H388V318A18 18 0 0 1 370 336H230A18 18 0 0 1 212 318Z"/></g>
 <g fill="#1b110a"><ellipse cx="260" cy="200" rx="7" ry="3.5" transform="rotate(-20 260 200)"/><ellipse cx="300" cy="188" rx="7" ry="3.5"/><ellipse cx="340" cy="200" rx="7" ry="3.5" transform="rotate(20 340 200)"/><ellipse cx="280" cy="216" rx="7" ry="3.5"/><ellipse cx="322" cy="216" rx="7" ry="3.5"/></g>
-<text x="300" y="402" text-anchor="middle" font-family="Georgia,'Times New Roman',serif" font-size="56" font-weight="bold" letter-spacing="6" fill="#d3a964">SULEIMAN</text>
+<text x="300" y="402" text-anchor="middle" font-family="Georgia,'Times New Roman',serif" font-size="56" font-weight="bold" letter-spacing="6" fill="#d3a964">SLIMANE</text>
 <path d="M170 430H250M350 430H430" stroke="#d3a964" stroke-width="1.5"/>
 <text x="300" y="443" text-anchor="middle" font-family="Georgia,'Times New Roman',serif" font-size="30" letter-spacing="16" fill="#d3a964">FOOD</text>
 <text x="300" y="490" text-anchor="middle" font-family="Georgia,'Times New Roman',serif" font-size="15" letter-spacing="5" fill="#eadbbe">SNACK &amp; FAST FOOD</text>
@@ -73,22 +77,28 @@ footer .script{font-size:2.1rem;line-height:1.2}
 <svg class="cn bl" aria-hidden="true"><use href="#co"/></svg><svg class="cn br" aria-hidden="true"><use href="#co"/></svg>
 <svg class="fl" aria-hidden="true"><use href="#fl"/></svg>
 <p class="script">Merci pour votre visite</p>
+<a class="avis" href="https://maps.app.goo.gl/LEmoofFVWHoDh5Nz7" target="_blank" rel="noopener">★ Donnez-nous votre avis</a>
+<p><a class="avis wa" href="https://wa.me/212606635924" target="_blank" rel="noopener">WhatsApp : +212 606-635924</a></p>
 </footer>
 
 <script>
-const M=[["Pizza",[["Margherita",25],["Thon",30],["Végétarienne",30],["Poulet",30],["Viande hachée",35],["Mixte",40],["4 Saisons",45],["Royale",45],["Moitié-Moitié",30]]],
-["Sandwich",[["Thon",15],["Saucisse",20],["Poulet",20],["Viande hachée",20],["Mixte",25],["Shawarma",25]]],
+const M=[["Pizza",[["Margherita",25],["Thon",30],["Végétarienne",30],["Poulet",30],["Viande hachée",35],["Mixte",40],["4 Saisons",45],["Royale",45],["Moitié-Moitié",30],["Crispy",35]]],
+["Sandwich",[["Thon",15],["Saucisse",20],["Poulet",20],["Viande hachée",20],["Mixte",25],["Shawarma",25],["Crispy",25]]],
 ["Panini",[["Poulet",25],["Kefta",25],["Mixte",30],["Fromage",20]]],
+["Shawarma",[["Normal",25],["Saroukh",35]]],
 ["Burger",[["Hamburger",25],["Cheese Burger",30],["Mega Burger",40]]],
-["Tacos",[["Poulet",25],["Viande hachée",30],["Mixte",35],["Nuggets",30],["Saucisse",30],["Shawarma",30]]],
+["Tacos",[["Poulet",25],["Viande hachée",30],["Mixte",35],["Nuggets",30],["Saucisse",30],["Shawarma",30],["Crispy",30]]],
+["Big Tacos",[["Poulet",40],["Mixte",45]]],
+["Bowl",[["Crispy",30],["Viande hachée",30],["Poulet",30],["Mixte",30]]],
 ["Plate",[["Poulet",35],["Nuggets",35],["Saucisse",30],["Viande hachée",35],["Émincé",40],["Mixte",40],["Wings",40],["Shawarma",35]]],
 ["Bagito",[["Poulet",30],["Viande hachée",30],["Mixte",35]]],
+["Pasticho",[["Poulet",30],["Viande hachée",30],["Mixte",35],["Fruits de mer",40]]],
 ["Calzone",[["Poulet",30],["Viande hachée",30],["Mixte",35],["Shawarma",30]]],
 ["Burritos",[["Poulet",25],["Viande hachée",30],["Mixte",30],["Thon",25]]],
 ["Pâtes",[["Normal",20],["Dinde",25],["Viande hachée",30],["Fruits de mer",40]]],
-["Jus",[["Orange",15],["Avocat",20]]],
-["Spécialité Suleiman Food",[["Khobza Spéciale",35]]],
-["Extra",[["Frites",5]]]];
+["Jus",[["Orange",15],["Avocat",20],["Apple",15],["Banane",15],["Zaâzaâ",30]]],
+["Spécialité Slimane Food",[["Khobza Spéciale",35]]],
+["Extra",[["Frites",5],["Eau minérale 1,5 L",10],["Eau minérale 500 ml",5]]]];
 const nav=document.querySelector('nav'),main=document.querySelector('main');
 const sm=matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth';
 const secs=[],btns=[];
@@ -96,7 +106,7 @@ M.forEach(([t,rows],i)=>{
   const s=document.createElement('section');
   s.innerHTML='<h2 class="script'+(t.length>12?' long':'')+'">'+t+'</h2><ul>'+rows.map(([n,p])=>'<li><span>'+n+'</span><i></i><b>'+p+' DH</b></li>').join('')+'</ul>';
   main.append(s);secs.push(s);
-  const b=document.createElement('button');b.textContent=t.split(' ')[0];
+  const b=document.createElement('button');b.textContent=t.startsWith('Spécialité')?'Spécialité':t;
   b.onclick=()=>s.scrollIntoView({behavior:sm});
   nav.append(b);btns.push(b);
 });
